@@ -1,0 +1,8 @@
+ansible
+crayons
+fabric>=2.0.0
+tabulate
+jinja2
+patchwork
+podman
+elasticsearch
